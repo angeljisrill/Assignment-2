@@ -1,0 +1,5 @@
+101,Philip,BSIT,89
+102,Jose,BSCS,92
+103,Ronald,BSIT,75
+104,Jisrill,BSCS,85
+105,Cristop,BSIT,90
